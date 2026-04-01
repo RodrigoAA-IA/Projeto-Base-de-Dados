@@ -1,0 +1,51 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="page-container">
+
+    <!-- HEADER DA QUERY -->
+    <div class="query-header {{ gradient }}">
+        <div class="query-header-icon">
+            {{ icon | safe }}
+        </div>
+
+        <h1 class="query-header-title">{{ title }}</h1>
+
+        <p class="query-header-desc">
+            Resultados da análise selecionada. Dados organizados automaticamente a partir da base de dados.
+        </p>
+
+        <a href="/queries/" class="query-back">← Voltar às Consultas</a>
+    </div>
+
+    <!-- BLOCO DA TABELA -->
+    <div class="query-table-container">
+
+        <h2>Resultados</h2>
+
+        {% if rows|length > 0 %}
+        <table class="query-table">
+            <tr>
+                {% for col in rows[0].keys() %}
+                    <th>{{ col }}</th>
+                {% endfor %}
+            </tr>
+
+            {% for row in rows %}
+            <tr>
+                {% for col in row.keys() %}
+                    <td>{{ row[col] }}</td>
+                {% endfor %}
+            </tr>
+            {% endfor %}
+        </table>
+        {% else %}
+        <p>Nenhum resultado encontrado.</p>
+        {% endif %}
+
+    </div>
+
+</div>
+
+{% endblock %}

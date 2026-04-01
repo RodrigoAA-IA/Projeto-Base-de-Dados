@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billionaires Database</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=finalissimo">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="/" class="brand">Billionaires Database</a>
+        </div>
+
+        <div class="nav-right">
+            <a href="/">Home</a>
+            <a href="/people/">Pessoas</a>
+            <a href="/countries/">Países</a>
+            <a href="/residences/">Residências</a>
+            <a href="/industry/">Indústrias</a>
+            <a href="/sources/">Fontes Riqueza</a>
+            <a href="/queries/">Queries</a>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/queries/">Estatísticas</a>
+                <a href="/about/">Sobre o Projeto</a>
+            </div>
+
+            <div class="footer-copyright">
+                &copy; Billionaires Database. Projeto desenvolvido para: Bases de Dados (CC205).
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="page-header-clean">
+    <h1 class="page-header-title">Países</h1>
+
+    <p class="page-header-desc">
+        Lista completa dos países incluídos na base de dados, contendo
+        população, indicadores económicos e relação com as residências
+        dos bilionários.
+    </p>
+
+    <ul class="page-header-list">
+        <li>✔ Consulta rápida do nome e população</li>
+        <li>✔ Acesso ao perfil completo do país</li>
+        <li>✔ Integração direta com Residências e Pessoas</li>
+    </ul>
+</div>
+
+<div class="page-container">
+
+    <h2 style="margin-top: 30px;">Lista de Países</h2>
+
+    <p class="result-info">
+        Total de <strong>{{ countries|length }}</strong> países registados.
+    </p>
+    <div style="margin-bottom: 20px; text-align: right;">
+        <form action="/countries/" method="get" style="display: inline-block;">
+            <input type="text" name="q" placeholder="Pesquisar país..." value="{{ search_query if search_query else '' }}" style="padding: 10px; border: 1px solid #ddd; border-radius: 6px; width: 250px;">
+            <button type="submit" class="btn-small" style="border: none; cursor: pointer; padding: 11px 20px;">Pesquisar</button>
+            {% if search_query %}<a href="/countries/" style="margin-left: 10px; color: #666; text-decoration: none;">✕ Limpar</a>{% endif %}
+        </form>
+    </div>
+    <div class="table-box">
+        <div class="scroll-table">
+            <table class="modern-table">
+
+                <thead>
+                    <tr>
+                        <th class="col-small">ID</th>
+                        <th>Nome</th>
+                        <th>População</th>
+                        <th class="col-actions">Detalhes</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for c in countries %}
+                    <tr>
+                        <td class="col-small">{{ c.id }}</td>
+                        <td>{{ c.country_name }}</td>
+                        <td>{{ c.country_pop }}</td>
+                        <td class="col-actions">
+                            <a class="btn-small" href="/countries/{{ c.id }}/">Ver</a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+
+            </table>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
+
+

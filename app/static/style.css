@@ -1,0 +1,685 @@
+/* ============================================================
+   RESET & BASE
+   ============================================================ */
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; 
+    background: #f4f6f9;
+    color: #222;
+    
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a { text-decoration: none; color: #0645ad; }
+a:hover { color: #000; }
+
+/* ============================================================
+   LAYOUT GLOBAL
+   ============================================================ */
+
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+    width: 100%;     
+    box-sizing: border-box; 
+    flex: 1;         
+}
+
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+
+.navbar {
+    width: 100%;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 20px 40px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .brand {
+    font-size: 22px;
+    font-weight: 800;
+    color: #000;
+}
+
+.navbar .nav-right a {
+    margin-left: 22px;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+
+.navbar .nav-right a:hover {
+    color: #0645ad;
+}
+
+/* ============================================================
+   HERO SECTION
+   ============================================================ */
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    border-radius: 25px;
+    background: linear-gradient(180deg, #f6f7fb, #f1ecf9, #f7ecec);
+    margin-top: 40px;
+}
+
+.hero h1 {
+    font-size: 64px;
+    font-weight: 800;
+    margin: 0;
+    line-height: 1.15;
+}
+
+.hero p {
+    max-width: 900px;
+    margin: 25px auto 40px;
+    font-size: 20px;
+    color: #444;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.btn-primary {
+    background: #4d8bff;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-primary:hover { background: #3c6fde; }
+
+.btn-outline {
+    border: 2px solid #444;
+    padding: 14px 32px;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #222;
+    transition: 0.25s;
+}
+
+.btn-outline:hover {
+    background: #222;
+    color: white;
+}
+
+/* ============================================================
+   TABLES 
+   ============================================================ */
+
+.table-box {
+    background: white;
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+    border: 1px solid #ececec;
+}
+
+.modern-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.modern-table thead {
+    background: #eef2f7;
+}
+
+.modern-table th {
+    padding: 14px;
+    font-weight: 600;
+    color: #222;
+    text-align: left;
+}
+
+.modern-table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.modern-table tr:nth-child(even) {
+    background: #fafafa;
+}
+
+.modern-table tr:hover {
+    background: #eef4ff;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media(max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+/* ============================================================
+   QUERIES — DASHBOARD PREMIUM (GRADIENTS + CARDS)
+   ============================================================ */
+
+.queries-subtitle {
+    font-size: 16px;
+    color: #555;
+    max-width: 700px;
+    margin-bottom: 40px;
+}
+
+.queries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    margin-top: 30px;
+}
+
+.query-card svg,
+.query-card svg * {
+    stroke: #fff !important;
+    fill: none !important;
+}
+
+.query-icon svg {
+    width: 42px;
+    height: 42px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.query-card {
+    padding: 0;
+    border-radius: 22px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: 0.25s ease;
+}
+
+.query-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.query-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.query-title {
+    margin-top: 8px;
+}
+
+
+.query-desc {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-top: 6px;
+}
+
+/* ============================================================
+   GRADIENT THEMES
+   ============================================================ */
+
+.gradient-gold {
+    background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+.gradient-blue {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+}
+
+.gradient-green {
+    background: linear-gradient(135deg, #c1dfc4, #deecdd);
+    color: #1a3c2f;
+}
+
+.gradient-purple {
+    background: linear-gradient(135deg, #d4c1ec, #f3e7ff);
+    color: #4b2b63;
+}
+
+.gradient-cyan {
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    color: #0e2f62;
+}
+
+.gradient-pink {
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+}
+
+.gradient-orange {
+    background: linear-gradient(135deg, #fceabb, #f8b500);
+    color: #5a3b00;
+}
+
+.gradient-dark {
+    background: linear-gradient(135deg, #bdc3c7, #2c3e50);
+}
+
+.gradient-aqua {
+    background: linear-gradient(135deg, #a8edea, #fed6e3);
+    color: #2b3a38;
+}
+
+.gradient-royal {
+    background: linear-gradient(135deg, #5ee7df, #b490ca);
+}
+
+.gradient-tech {
+    background: linear-gradient(135deg, #d7d2cc, #304352);
+}
+
+.gradient-red {
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+}
+
+/* ================================
+   HEADER DA QUERY
+================================ */
+
+.query-header {
+    border-radius: 22px;
+    padding: 45px;
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.query-header-icon svg {
+    width: 60px;
+    height: 60px;
+    stroke: white !important;
+    margin-bottom: 15px;
+}
+
+.query-header-title {
+    font-size: 34px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.query-header-desc {
+    margin-top: 10px;
+    font-size: 17px;
+    opacity: 0.9;
+}
+
+.query-back {
+    display: inline-block;
+    margin-top: 18px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    opacity: 0.95;
+}
+.query-back:hover {
+    opacity: 1;
+}
+
+
+/* ================================
+   TABELA ESTILIZADA
+================================ */
+
+.query-table-container {
+    background: white;
+    padding: 25px 32px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.query-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.query-table th {
+    background-color: #f1f3f5;
+    padding: 12px;
+    border-bottom: 2px solid #ddd;
+    font-weight: 600;
+}
+
+.query-table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.query-table tr:hover td {
+    background-color: #fafafa;
+}
+
+/* ============================================================
+   HEADER CLEAN
+   ============================================================ */
+
+.page-header-clean {
+    background: linear-gradient(180deg, #f6f7fb, #f1ecf9, #f7ecec);
+    
+    color: #222222; 
+    border: 1px solid #eef0f5;
+    
+    
+    padding: 30px 20px; 
+    border-radius: 16px;
+    margin-bottom: 30px;
+    text-align: center;
+    
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.page-header-title {
+    font-size: 32px; 
+    font-weight: 800;
+    margin-bottom: 10px; 
+    color: #111;
+    letter-spacing: -0.5px;
+    margin-top: 0;
+}
+
+.page-header-desc {
+    font-size: 16px; 
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 15px auto; 
+    line-height: 1.5;
+}
+
+.page-header-list {
+    display: inline-block;
+    text-align: left;
+    color: #444;
+    font-size: 14px;
+    margin-top: 5px;
+    line-height: 1.6;
+    padding-left: 0; 
+}
+
+.page-header-list li {
+    list-style: none; 
+    margin-bottom: 4px;
+}
+
+/* ============================================================
+   RODAPÉ (FOOTER) - ESTILO CLEAN
+   ============================================================ */
+
+.site-footer {
+    background: #ffffff;
+    border-top: 1px solid #e1e4e8; 
+    padding: 40px 20px;
+    margin-top: 60px; 
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-links {
+    margin-top: 10px;
+}
+
+.footer-links a {
+    color: #555;
+    font-weight: 500;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #4d8bff; 
+}
+
+.footer-copyright {
+    opacity: 0.8;
+}
+
+/* ============================================================
+   ESTILO FINAL DOS LINKS DA TABELA 
+   ============================================================ */
+
+.modern-table td a {
+    color: #555555 !important;        
+    text-decoration: none !important;
+    border-bottom: 1px dotted #999 !important;
+    font-weight: 400 !important;
+}
+
+.modern-table td a:hover {
+    color: #4d8bff !important;        
+    border-bottom: 1px solid #4d8bff !important;
+    background-color: rgba(77, 139, 255, 0.1);
+}
+
+.modern-table td a.name-link {
+    color: #222222 !important;        
+    font-weight: 700 !important;      
+    border-bottom: none !important;   
+}
+
+.modern-table td a.name-link:hover {
+    color: #4d8bff !important;
+    text-decoration: underline !important;
+    background-color: transparent !important;
+    border-bottom: none !important;
+}
+
+.modern-table td a.btn-small {
+    color: #ffffff !important;
+    background-color: #4a61dd !important;
+    border: none !important;
+    text-decoration: none !important;
+    padding: 4px 10px !important;
+    border-radius: 6px !important;
+}
+
+.modern-table td a.btn-small:hover {
+    background-color: #3c54d0 !important;
+}
+
+
+/* ============================================
+
+DEVELOPERS SECTION
+
+============================================ */
+
+
+
+.dev-section {
+text-align: center;
+margin-top: 80px;
+}
+
+.dev-section h2 {
+font-size: 32px;
+font-weight: 700;
+text-align: center;
+margin-bottom: 30px;
+}
+
+.dev-cards {
+display: flex;
+justify-content: center;
+gap: 30px;
+flex-wrap: wrap;
+margin-top: 20px;
+}
+
+.dev-card {
+background: white;
+padding: 20px 25px;
+border-radius: 15px;
+width: 220px;
+text-align: center;
+box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.dev-card h3 {
+font-size: 20px;
+font-weight: 700;
+margin-bottom: 6px;
+}
+
+.dev-card p {
+font-size: 14px;
+color: #555;
+}
+
+.detail-box {
+background: white;
+padding: 30px;
+border-radius: 18px;
+box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+border: 1px solid #e6e6e6;
+max-width: 700px;
+margin-top: 25px;
+}
+
+.detail-table {
+width: 100%;
+border-collapse: collapse;
+}
+
+.detail-table th {
+width: 35%;
+text-align: left;
+padding: 12px;
+background: #f5f7fb;
+border-bottom: 1px solid #ddd;
+font-weight: 600;
+}
+
+.detail-table td {
+padding: 12px;
+border-bottom: 1px solid #eee;
+}
+
+.detail-table tr:nth-child(even) td {
+background: #fafafa;
+}
+
+/* ============================================================
+OUTROS COMPONENTES
+============================================================ */
+
+.flashcard {
+background: white;
+padding: 40px;
+border-radius: 18px;
+box-shadow: 0 6px 22px rgba(0,0,0,0.08);
+margin-bottom: 40px;
+}
+
+.flashcard h1 {
+margin-top: 0;
+}
+
+.btn-small {
+background: #4a61dd;
+color: white;
+padding: 4px 10px;
+border-radius: 6px;
+text-decoration: none;
+font-size: 13px;
+}
+
+.text-center {
+text-align: center;
+}
+
+/* ============================================================
+HEADER CLEAN (BACKUP OU VARIAÇÃO)
+============================================================ */
+
+.gradient-home {
+background: linear-gradient(180deg, #f6f7fb, #f1ecf9, #f7ecec);
+padding: 50px 40px;
+border-radius: 22px;
+text-align: center;
+box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+margin-bottom: 40px;
+}
+
+.header-clean-title {
+font-size: 38px;
+font-weight: 800;
+margin-bottom: 15px;
+color: #222;
+}
+
+.header-clean-desc {
+max-width: 800px;
+margin: 0 auto 20px auto;
+font-size: 16px;
+color: #333;
+}
+
+.header-clean-list {
+display: inline-block;
+text-align: left;
+color: #333;
+font-size: 15px;
+margin-top: 10px;
+line-height: 1.55;
+}
+
+.header-clean-list li {
+margin-bottom: 6px;
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,95 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="page-header-clean">
+    <h1 class="page-header-title">Residências</h1>
+
+    <p class="page-header-desc">
+        Esta secção apresenta as cidades onde vivem os bilionários da base de dados,
+        incluindo país e região associados.
+    </p>
+
+    <ul class="page-header-list">
+        <li>✔ Visualização rápida das localizações</li>
+        <li>✔ Organização por cidade, estado e região</li>
+        <li>✔ Acesso ao perfil individual da residência</li>
+    </ul>
+</div>
+
+<div class="main-container">
+
+    <h2 style="margin-top: 30px;">Lista de Residências</h2>
+
+    <p class="result-info">
+        Encontradas <strong>{{ residences|length }}</strong> localidades.
+    </p>
+    <div style="margin-bottom: 20px; text-align: right;">
+        <form action="/residences/" method="get" style="display: inline-block;">
+            <input type="text" name="q" 
+                   placeholder="Pesquisar cidade ou país..." 
+                   value="{{ search_query if search_query else '' }}"
+                   style="padding: 10px; border: 1px solid #ddd; border-radius: 6px; width: 250px;">
+            
+            <button type="submit" class="btn-small" 
+                    style="border: none; cursor: pointer; padding: 11px 20px; font-size: 14px;">
+                Pesquisar
+            </button>
+            
+            {% if search_query %}
+                <a href="/residences/" style="margin-left: 10px; color: #666; text-decoration: none; font-size: 14px;">
+                    ✕ Limpar
+                </a>
+            {% endif %}
+        </form>
+    </div>
+
+    <div class="table-box">
+        <table class="modern-table">
+            <thead>
+                <tr>
+                    <th>Cidade</th>
+                    <th>Estado / Região</th>
+                    <th>País</th> <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for r in residences %}
+                <tr>
+                    <td>
+                        <a href="/residences/{{ r.id }}/" class="name-link">
+                            {{ r.city_of_residence }}
+                        </a>
+                    </td>
+
+                    <td>
+                        {{ r.residence_state if r.residence_state else '—' }}
+                    </td>
+
+                    <td>
+                        {% if r.country_name %}
+                            <a href="/countries/{{ r.country_true_id }}/">
+                                {{ r.country_name }}
+                            </a>
+                        {% else %}
+                            —
+                        {% endif %}
+                    </td>
+
+                    <td class="col-actions">
+                        <a href="/residences/{{ r.id }}/" class="btn-small">Ver</a>
+                    </td>
+                </tr>
+                {% else %}
+                <tr>
+                    <td colspan="4" style="text-align: center; padding: 20px; color: #666;">
+                        Nenhuma residência encontrada.
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+{% endblock %}

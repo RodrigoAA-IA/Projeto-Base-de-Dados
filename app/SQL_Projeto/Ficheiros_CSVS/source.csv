@@ -1,0 +1,839 @@
+id,source_name
+1,3D printing
+2,AOL
+3,Accounting services
+4,Acoustic components
+5,Adhesives
+6,Advertising
+7,Aerospace
+8,Agribusiness
+9,Agriculture
+10,Agrochemicals
+11,Air compressors
+12,Airbnb
+13,Aircraft leasing
+14,Airline
+15,Airlines
+16,Airport
+17,Airport management
+18,Airports
+19,Alcohol
+20,Alcoholic beverages
+21,Aldi
+22,Aluminium
+23,Aluminum
+24,Aluminum products
+25,Amazon
+26,Amusement parks
+27,Animal health
+28,Apparel
+29,Apple
+30,Appliances
+31,Art
+32,Art collection
+33,Asset management
+34,Auto dealers
+35,Auto dealerships
+36,Auto loans
+37,Auto parts
+38,Auto repair
+39,Automobiles
+40,Automotive
+41,Automotive brakes
+42,Automotive technology
+43,Aviation
+44,BMW
+45,Bakeries
+46,Bakery chain
+47,Baltimore Ravens
+48,Banking
+49,Banks
+50,Bars
+51,Basketball
+52,Batteries
+53,Battery components
+54,Battery separators
+55,Beauty products
+56,Beef packing
+57,Beef processing
+58,Beer
+59,Beer distribution
+60,Berkshire Hathaway
+61,Best Buy
+62,Beverages
+63,Billboards
+64,Bio-Pharma
+65,Biochemicals
+66,Biomedical products
+67,Biopharmaceuticals
+68,Biotech
+69,Biotech and investments
+70,Biotech investing
+71,Biotechnology
+72,Blockchain
+73,Blockchain technology
+74,Bloomberg LP
+75,Book distribution
+76,Brakes
+77,Brewery
+78,Budget airline
+79,Building
+80,Building materials
+81,Building supplies
+82,Business software
+83,Cable
+84,Cable TV
+85,Cable television
+86,Cables & wires
+87,Call centers
+88,Campbell Soup
+89,Candy
+90,Car dealerships
+91,Car rentals
+92,Carbon fiber products
+93,Cargill
+94,Carnival Cruises
+95,Carpet
+96,Cars
+97,Casinos
+98,Casinos/hotels
+99,Cell phone distribution
+100,Cement
+101,Chanel
+102,Charlotte Hornets
+103,Cheese
+104,Chemical
+105,Chemical industry
+106,Chemical products
+107,Chemicals
+108,Chewing gum
+109,Chick-fil-A
+110,Chicken processing
+111,Cirque du Soleil
+112,Cleaning products
+113,Clinical diagnostics
+114,Clinical trials
+115,Cloud computing
+116,Cloud storage service
+117,Coal
+118,Coal mines
+119,Cobalt
+120,Coca Cola Israel
+121,Coca-Cola Israel
+122,Coca-Cola bottler
+123,Coffee
+124,Coffee makers
+125,Coking
+126,Columbia Sportswear
+127,Comcast
+128,Commodities
+129,Communication equipment
+130,Communications
+131,Computer games
+132,Computer hardware
+133,Computer networking
+134,Computer services
+135,Conglomerate
+136,Construction
+137,Construction Vehicles
+138,Construction equipment
+139,Construction materials
+140,Consumer
+141,Consumer electronics
+142,Consumer goods
+143,Consumer products
+144,Contact Lens
+145,Convenience stores
+146,Convinience stores
+147,Cooking appliances
+148,Copper
+149,Copy machines
+150,Cosmetics
+151,Cruises
+152,Cryptocurrency
+153,Cryptocurrency exchange
+154,Cybersecurity
+155,Dairy
+156,Dairy & consumer products
+157,Dallas Cowboys
+158,Dallas Mavericks
+159,Damaged cars
+160,Data analytics
+161,Data centers
+162,Data management
+163,Defense
+164,Defense Contracting
+165,Defense contractor
+166,Dell Technologies
+167,Dental implants
+168,Dental materials
+169,Dental products
+170,Department stores
+171,Diamond jewelry
+172,Diamonds
+173,Dick's Sporting Goods
+174,Digital advertising
+175,DirecTV
+176,Discount brokerage
+177,Disney
+178,Diversified
+179,Dolby Laboratories
+180,Dole
+181,Drones
+182,Drug distribution
+183,Drugstores
+184,E-cigarettes
+185,E-commerce
+186,E-commerce software
+187,EBay
+188,EasyJet
+189,Ecommerce
+190,Edible oil
+191,Education
+192,Education technology
+193,Electric bikes
+194,Electric power
+195,Electric scooters
+196,Electric vehicles
+197,Electrical appliances
+198,Electrical equipment
+199,Electrodes
+200,Electronic components
+201,Electronic trading
+202,Electronics
+203,Electronics components
+204,Elevators
+205,Email marketing
+206,Energy
+207,Energy drink
+208,Energy drinks
+209,Energy services
+210,Engineering
+211,Entertainment
+212,Estee Lauder
+213,Estée Lauder
+214,Executive search
+215,Express delivery
+216,Eyeglases
+217,Eyeglasses
+218,FIAT
+219,Facebook
+220,Fashion
+221,Fashion investments
+222,Fashion retail
+223,Fashion retailer
+224,Fast fashion
+225,Fast food
+226,Fasteners
+227,FedEx
+228,Feed
+229,Fertilizer
+230,Fertilizers
+231,Fiber optic cables
+232,Fidelity
+233,Finance
+234,Finance and investments
+235,Finance services
+236,Financial information
+237,Financial services
+238,Financial technology
+239,Fine jewelry
+240,Fintech
+241,Fish farming
+242,Fisheries
+243,Fitness clothing
+244,Fitness equipment
+245,Flavorings
+246,Flipkart
+247,Flooring
+248,Food
+249,Food & beverage retailing
+250,Food delivery
+251,Food distribution
+252,Food processing
+253,Food service
+254,Food services
+255,Footwear
+256,Forestry
+257,Formula One
+258,Franklin Templeton
+259,Frozen foods
+260,Furniture
+261,Furniture retail
+262,Furniture retailing
+263,Gambling
+264,Gambling products
+265,Gambling software
+266,Gaming
+267,Gap
+268,Gas
+269,Gas stations
+270,Genentech
+271,Generic drugs
+272,Getty Oil
+273,Glass
+274,Gold
+275,Golden State Warriors
+276,Golf
+277,Google
+278,Greek yogurt
+279,Grocery delivery service
+280,Grocery stores
+281,Groupon
+282,Gym equipment
+283,H&M
+284,Hair care products
+285,Hair dryers
+286,Hair products
+287,Hand tools
+288,Hardware
+289,Hardware stores
+290,Health IT
+291,Health care
+292,Health clinics
+293,Health products
+294,Healthcare
+295,Healthcare IT
+296,Healthcare services
+297,Healthcare software
+298,Hearing aids
+299,Heating
+300,Heating and cooling equipment
+301,Hedge fund
+302,Hedge funds
+303,Heineken
+304,Herbal products
+305,Hermes
+306,Home Depot
+307,Home appliances
+308,Home furnishings
+309,Home improvement stores
+310,Home sales
+311,Home-cleaning robots
+312,Homebuilder
+313,Homebuilding
+314,Hospitality
+315,Hospitals
+316,Hot sauce
+317,Hotels
+318,Household chemicals
+319,Houston Rockets
+320,Hydraulic machinery
+321,Hydraulic pumps
+322,Hygiene products
+323,Hyundai
+324,IKEA
+325,IT
+326,IT consulting
+327,IT provider
+328,Imaging systems
+329,In-N-Out Burger
+330,Indianapolis Colts
+331,Industrial equipment
+332,Industrial explosives
+333,Industrial lasers
+334,Industrial machinery
+335,Infant formula
+336,Information technology
+337,Infrastructure
+338,Instagram
+339,Insurance
+340,Intel
+341,Internet
+342,Internet and software
+343,Internet media
+344,Internet search
+345,Internet service provider
+346,Investing
+347,Investment
+348,Investment banking
+349,Investment research
+350,Investments
+351,Iron ore mining
+352,Jewellery
+353,Jewelry
+354,Johnson & Johnson
+355,Kitchen appliances
+356,Koch Industries
+357,L'Oréal
+358,LED lighting
+359,LG
+360,LVMH
+361,Laboratory services
+362,Las Vegas Raiders
+363,Lego
+364,Leveraged buyouts
+365,Lighting
+366,LinkedIn
+367,Liquefied natural gas
+368,Liquor
+369,Liquor stores
+370,Lithium
+371,Lithium batteries
+372,Lithium battery
+373,Lithium-ion battery cap
+374,Little Caesars Pizza
+375,Live entertainment
+376,Logistics
+377,Los Angeles Angels
+378,Low-cost airlines
+379,Lululemon
+380,Lumber
+381,Luxury goods
+382,Machine tools
+383,Machinery
+384,Magazines
+385,Manufacturing
+386,Mapping software
+387,Margaritaville
+388,Marvel comics
+389,Materials
+390,Mattresses
+391,Measuring instruments
+392,Meat processing
+393,Media
+394,Medical cosmetics
+395,Medical devices
+396,Medical diagnostic equipment
+397,Medical diagnostics
+398,Medical equipment
+399,Medical packaging
+400,Medical patents
+401,Medical products
+402,Medical services
+403,Medical technology
+404,Messaging app
+405,Messaging software
+406,Metal processing
+407,Metals
+408,Metals and mining
+409,Metalworking tools
+410,Microchip testing
+411,Microsoft
+412,Minerals processing
+413,Mining
+414,Mobile payments
+415,Mobile phone retailer
+416,Mobile phones
+417,Money management
+418,Mortgage lender
+419,Motorcycles
+420,Motorhomes
+421,Motors
+422,Movie making
+423,Movies
+424,Music
+425,Mutual funds
+426,NFL team
+427,Nascar
+428,Natural gas
+429,Natural gas distribution
+430,Navigation equipment
+431,Netflix
+432,Netscape
+433,New Balance
+434,New England Patriots
+435,New Orleans Saints
+436,Newspapers
+437,Nickel
+438,Nike
+439,Non-ferrous metals
+440,Nutella
+441,Nutrition
+442,Nutritional supplements
+443,Office real estate
+444,Oil
+445,Oil & gas
+446,Oil and gas
+447,Oil refinery
+448,Oil refining
+449,Oil trading
+450,Oilfield equipment
+451,Online apparel retail
+452,Online dating
+453,Online entertainment
+454,Online gambling
+455,Online games
+456,Online gaming
+457,Online media
+458,Online payments
+459,Online recruitment
+460,Online retail
+461,Online retailing
+462,Online services
+463,Online universities
+464,Optical components
+465,Optometry
+466,Oracle
+467,Pachinko machines
+468,Package delivery
+469,Packaging
+470,Packaging materials
+471,Paint
+472,Paints
+473,Palm oil
+474,Paper
+475,Paper & related products
+476,Paper manufacturing
+477,PayPal
+478,Payment processing
+479,Payment software
+480,Payments
+481,Payments software
+482,Payroll processing
+483,Payroll services
+484,Payroll software
+485,Pearlescent pigments
+486,Personal care goods
+487,Pest control
+488,Pet food
+489,Petro Fibre
+490,Petro Firbe
+491,Petrochemicals
+492,Petroleum
+493,Phamaceuticals
+494,Pharmaceutical
+495,Pharmaceutical ingredients
+496,Pharmaceutical services
+497,Pharmaceuticals
+498,Pharmacies
+499,Pharmacy
+500,Philadelphia Eagles
+501,Photovoltaic equipment
+502,Photovoltaics
+503,Pig breeding
+504,Pinterest
+505,Pipe Manufacturing
+506,Pipelines
+507,Plastic pipes
+508,Plastics
+509,Plush toys
+510,Pneumatic equipments
+511,Polyester
+512,Ports
+513,Poultry
+514,Poultry breeding
+515,Poultry genetics
+516,Poultry processing
+517,Powdered metal
+518,Power
+519,Power equipment
+520,Power strip
+521,Power strips
+522,Power supply equipment
+523,Power tools
+524,Precious metals
+525,Precision machinery
+526,Price comparison website
+527,Printed circuit boards
+528,Printing
+529,Private equity
+530,Property
+531,Prosthetics
+532,Publishing
+533,Pulp and paper
+534,Quartz products
+535,Quicken Loans
+536,RVs
+537,Readymade garments
+538,Real Estate
+539,Real estate
+540,Real estate development
+541,Real estate finance
+542,Real estate management
+543,Real estate services
+544,Record label
+545,Red Bull
+546,Reebok
+547,Refinery
+548,Renewable energy
+549,Restaurant
+550,Restaurants
+551,Retail
+552,Retail stores
+553,Retailing
+554,Roku
+555,SAP
+556,Salsa
+557,Samsung
+558,San Francisco 49ers
+559,Sandwich chain
+560,Satellite TV
+561,Scaffolding
+562,Scientific equipment
+563,Search engine
+564,Sears
+565,Security
+566,Security services
+567,Security software
+568,Seed production
+569,Self storage
+570,Semiconductor
+571,Semiconductor devices
+572,Semiconductor materials
+573,Semiconductors
+574,Sensor systems
+575,Sensor technology
+576,Sensors
+577,Shapewear
+578,Shipbuilding
+579,Shipping
+580,Shoes
+581,Shopping centers
+582,Shopping malls
+583,Silicon
+584,Skincare
+585,Slim-Fast
+586,Smartphone components
+587,Smartphone screens
+588,Smartphones
+589,Snack bars
+590,Snacks
+591,Snapchat
+592,Sneakers
+593,Social media
+594,Soft drinks
+595,Software
+596,Software firm
+597,Software services
+598,Solar
+599,Solar energy
+600,Solar energy equipment
+601,Solar equipment
+602,Solar inverters
+603,Solar panel components
+604,Solar panel materials
+605,Solar panels
+606,Solar systems
+607,Solar wafers and modules
+608,Soy sauce
+609,Space
+610,SpaceX
+611,Spanx
+612,Specialty chemicals
+613,Spirits
+614,Sporting goods
+615,Sporting goods retail
+616,Sports
+617,Sports apparel
+618,Sports data
+619,Sports drink
+620,Sports retailing
+621,Sports shoes
+622,Sports team
+623,Sports teams
+624,Spotify
+625,Square
+626,Staffing
+627,Staffing & recruiting
+628,Stainless steel products
+629,Star Wars
+630,Starbucks
+631,Stationery
+632,Steel
+633,Steel pipes
+634,Steel production
+635,Steel tubes
+636,Stock brokerage
+637,Stock exchange
+638,Stock photos
+639,Storage facilities
+640,Subway
+641,Sugar
+642,Sunglasses
+643,Supermarkets
+644,Surveillance equipment
+645,TD Ameritrade
+646,TV
+647,TV broadcasting
+648,TV network
+649,TV programs
+650,TV shows
+651,Tech investments
+652,Technology
+653,Technology services
+654,Telecom
+655,Telecommunication
+656,Telecoms
+657,Temp agency
+658,Tennessee Titans
+659,Tequila
+660,Tesla
+661,Testing equipment
+662,Textile
+663,Textiles
+664,Ticketing service
+665,TikTok
+666,Tiles
+667,Timberland
+668,Tire
+669,Tires
+670,Titanium
+671,Tobacco
+672,Tobacco distribution
+673,Toll roads
+674,Touch screens
+675,Tourism
+676,Toyota dealerships
+677,Toys
+678,Tractors
+679,Trader Joe's
+680,Trading
+681,Train cars
+682,Transport
+683,Transportation
+684,Travel
+685,Trucking
+686,Twitter
+687,Two wheelers
+688,Two-wheelers
+689,Tyre manufacturing machinery
+690,U-Haul
+691,Uber
+692,Under Armour
+693,Urban Outfitters
+694,Used cars
+695,Utilities
+696,Vaccines
+697,Vacuums
+698,Valve manufacturing
+699,Valves
+700,Venture capital
+701,Venture capital investing
+702,Video games
+703,Video streaming
+704,Video streaming app
+705,Video surveillance
+706,Videogames
+707,Virgin
+708,Virtual reality
+709,Vitamins
+710,Vodka
+711,Waffle House
+712,Walmart
+713,Warehouse automation
+714,Washington Commanders
+715,Waste disposal
+716,Waste management
+717,WeWork
+718,Web hosting
+719,Wedding dresses
+720,WhatsApp
+721,Wine
+722,Winter jackets
+723,Wire & cables
+724,Wireless networking
+725,Yahoo
+726,Zara
+727,Zoom Video Communications
+728,agribusiness
+729,airlines
+730,airport
+731,apparel
+732,art
+733,asset management
+734,automobiles
+735,automotive
+736,autoparts
+737,banking
+738,baseball
+739,batteries
+740,beverages
+741,car dealerships
+742,cement mixers
+743,chemicals
+744,chocolates
+745,coal
+746,coal mining
+747,commodities
+748,construction
+749,cooling equipment
+750,copper products
+751,cosmetics
+752,credit cards
+753,cultural industry
+754,development
+755,digital effects
+756,distribution
+757,diversified
+758,education
+759,electronics
+760,endorsements
+761,energy
+762,energy drinks
+763,engineering
+764,entertainment
+765,escalators
+766,ethanol
+767,fast food
+768,fertilizers
+769,food
+770,gambling
+771,gaming
+772,gas
+773,grains
+774,healthcare
+775,hotels
+776,insurance
+777,investment
+778,investments
+779,land
+780,logistics
+781,lotteries
+782,lumber mills
+783,machinery
+784,manufacturing
+785,media
+786,medical devices
+787,metals
+788,minerals
+789,mining
+790,mining machinery
+791,mixed martial arts
+792,motels
+793,movie production
+794,nickel mining
+795,oil
+796,oil-services
+797,outsourcing
+798,pachinko
+799,paints
+800,paper
+801,pet food
+802,petrochemicals
+803,pharmaceuticals
+804,pipes
+805,power
+806,private equity
+807,property
+808,racing
+809,real estate
+810,reality TV
+811,record labels
+812,retail
+813,scooters
+814,seafood
+815,semiconductor
+816,shipping
+817,software
+818,software services
+819,spandex
+820,sports
+821,sports team
+822,sportswear
+823,steel
+824,sugar
+825,supermarkets
+826,tech
+827,technology
+828,telecom
+829,telecommunications
+830,television
+831,tequila
+832,tobacco
+833,transport
+834,transportation
+835,utilities
+836,vaccines
+837,wellness products
+838,wholesale

@@ -1,0 +1,72 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="page-container">
+
+    <div class="page-grid">
+
+        <!-- FLASHCARD À ESQUERDA -->
+        <section class="flashcard">
+
+            <h1>{{ residence.city_of_residence }}</h1>
+            <div class="section-divider"></div>
+
+            <p>
+                Informações gerais sobre esta localização associada a bilionários do sistema.
+            </p>
+
+            <p><strong>Estado:</strong> {{ residence.residence_state or "—" }}</p>
+            <p><strong>Região:</strong> {{ residence.residence_region or "—" }}</p>
+            <p><strong>País:</strong> {{ residence.country_name or "—" }}</p>
+
+            <a href="/residences/" class="btn-small" style="margin-top: 10px;">
+                ← Voltar
+            </a>
+        </section>
+
+
+        <!-- TABELA DETALHADA À DIREITA -->
+        <section class="table-box">
+
+            <h2>Detalhes da Residência</h2>
+
+            <table class="modern-table">
+                <tbody>
+
+                    <tr>
+                        <th>ID</th>
+                        <td>{{ residence.id }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Cidade</th>
+                        <td>{{ residence.city_of_residence or "—" }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Estado</th>
+                        <td>{{ residence.residence_state or "—" }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Região</th>
+                        <td>{{ residence.residence_region or "—" }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>País</th>
+                        <td>{{ residence.country_name or "—" }}</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </section>
+
+    </div>
+
+</div>
+
+{% endblock %}
+

@@ -1,0 +1,114 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="page-container">
+
+    <div class="page-grid">
+
+        <!-- FLASHCARD COM RESUMO -->
+        <section class="flashcard">
+
+            <h1>{{ country.country_name }}</h1>
+            <div class="section-divider"></div>
+
+            <p>
+                Este cartão apresenta um resumo dos principais indicadores económicos
+                e demográficos do país.
+            </p>
+
+            <p><strong>População:</strong> {{ country.country_pop }}</p>
+            <p><strong>Expectativa de Vida:</strong> {{ country.life_expectancy }}</p>
+            <p><strong>PIB:</strong> {{ country.gdp_country }}</p>
+            <p><strong>Taxa de Imposto:</strong> {{ country.tax_rate }}%</p>
+
+            <hr>
+
+            <a href="/countries/" class="btn-small">← Voltar</a>
+        </section>
+
+
+        <!-- TABELA DETALHADA DO PAÍS -->
+        <section class="table-box">
+
+            <h2>Detalhes Completos do País</h2>
+
+            <table class="modern-table">
+                <tbody>
+
+                    <tr>
+                        <th>ID</th>
+                        <td>{{ country.id }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Nome</th>
+                        <td>{{ country.country_name }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>CPI (Índice de Preços)</th>
+                        <td>{{ country.cpi_country }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Variação do CPI</th>
+                        <td>{{ country.cpi_change_country }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>PIB</th>
+                        <td>{{ country.gdp_country }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Ensino Terciário (%)</th>
+                        <td>{{ country.g_tertiary_ed_enroll }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Ensino Primário (%)</th>
+                        <td>{{ country.g_primary_ed_enroll }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Expectativa de Vida</th>
+                        <td>{{ country.life_expectancy }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>População</th>
+                        <td>{{ country.country_pop }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Latitude</th>
+                        <td>{{ country.country_lat }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Longitude</th>
+                        <td>{{ country.country_long }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Receita de Impostos</th>
+                        <td>{{ country.tax_revenue }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Taxa de Imposto (%)</th>
+                        <td>{{ country.tax_rate }}</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </section>
+
+    </div>
+
+</div>
+
+{% endblock %}
+    

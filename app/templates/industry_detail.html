@@ -1,0 +1,90 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="page-container">
+
+    <div class="page-grid">
+
+        <!-- FLASHCARD À ESQUERDA -->
+        <section class="flashcard">
+
+            <h1>{{ industry.industry_name }}</h1>
+            <div class="section-divider"></div>
+
+            <p>
+                Esta indústria representa o principal setor económico associado
+                aos bilionários que nela atuam.
+            </p>
+
+            <p><strong>ID da Indústria:</strong> {{ industry.id }}</p>
+
+            <hr>
+
+            <a href="/industry/" class="btn-small">← Voltar</a>
+        </section>
+
+
+        <!-- TABELA & LISTA DE PESSOAS -->
+        <section class="table-box">
+
+            <h2>Detalhes da Indústria</h2>
+
+            <table class="modern-table">
+                <tbody>
+                    <tr>
+                        <th>ID</th>
+                        <td>{{ industry.id }}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Nome</th>
+                        <td>{{ industry.industry_name }}</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2 style="margin-top: 30px;">Pessoas Associadas</h2>
+
+            {% if people and people|length > 0 %}
+            <div class="scroll-table">
+                <table class="modern-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nome</th>
+                            <th>Riqueza</th>
+                            <th>Idade</th>
+                            <th>Perfil</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for p in people %}
+                        <tr>
+                            <td>{{ p.id }}</td>
+                            <td>{{ p.full_name }}</td>
+                            <td>{{ p.wealth }}</td>
+                            <td>{{ p.age }}</td>
+                            <td>
+                                <a class="btn-small" href="/people/{{ p.id }}/">Ver</a>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+            {% else %}
+            <p style="margin-top: 15px;">Nenhuma pessoa associada a esta indústria.</p>
+            {% endif %}
+
+        </section>
+
+    </div>
+
+</div>
+
+{% endblock %}
+
+

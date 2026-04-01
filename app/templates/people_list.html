@@ -1,0 +1,125 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="page-header-clean">
+    <h1 class="page-header-title">Pessoas</h1>
+
+    <p class="page-header-desc">
+        Esta secção apresenta a lista completa de bilionários,
+        incluindo riqueza, idade, país de cidadania, indústria principal
+        e detalhes individuais.
+    </p>
+
+    <ul class="page-header-list">
+        <li>✔ Visualização rápida dos principais atributos</li>
+        <li>✔ Ordenação pelo ranking oficial Forbes</li>
+        <li>✔ Acesso direto ao perfil detalhado</li>
+    </ul>
+</div>
+
+<div class="page-container">
+
+    <h2 style="margin-top: 30px;">Lista de Pessoas</h2>
+
+    <p class="result-info">
+        Encontradas <strong>{{ people|length }}</strong> pessoas no sistema.
+    </p>
+    <div style="margin-bottom: 20px; text-align: right;">
+        <form action="/people/" method="get" style="display: inline-block;">
+            <input type="text" name="q" 
+                   placeholder="Pesquisar nome (ex: Elon)..." 
+                   value="{{ search_query if search_query else '' }}"
+                   style="padding: 10px; border: 1px solid #ddd; border-radius: 6px; width: 250px;">
+            
+            <button type="submit" class="btn-small" 
+                    style="border: none; cursor: pointer; padding: 11px 20px; font-size: 14px;">
+                Pesquisar
+            </button>
+            
+            {% if search_query %}
+                <a href="/people/" style="margin-left: 10px; color: #666; text-decoration: none; font-size: 14px;">
+                    ✕ Limpar
+                </a>
+            {% endif %}
+        </form>
+    </div>
+   <div class="table-box">
+        <div class="scroll-table">
+            <table class="modern-table">
+                <thead>
+                    <tr>
+                        <th class="col-rank">Rank</th>
+                        <th>Nome</th>
+                        
+                        <th>Fontes de Riqueza</th> 
+                        
+                        <th>Indústria</th>
+                        <th>Residência</th>
+                        <th>País</th>
+                        <th class="col-actions">Perfil</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for p in people %}
+                    <tr>
+                        <td class="col-rank">{{ p.rank }}</td>
+                        
+                        <td>
+                            <a href="/people/{{ p.id }}/" class="name-link">
+                                {{ p.full_name }}
+                            </a>
+                        </td>   
+                        <td>
+                            {% if p.sources %}
+                                {% for s in p.sources %}
+                                    <a href="/sources/{{ s.id }}/">
+                                        {{ s.source_name }}
+                                    </a>{% if not loop.last %}, {% endif %}
+                                {% endfor %}
+                            {% else %}
+                                <span style="color: #ccc;">—</span>
+                            {% endif %}
+                        </td>
+
+                        <td>
+                            {% if p.industry_name %}
+                                <a href="/industry/{{ p.industry_true_id }}/">
+                                    {{ p.industry_name }}
+                                </a>
+                            {% else %}
+                                —
+                            {% endif %}
+                        </td>
+
+                        <td>
+                            {% if p.city_of_residence %}
+                                <a href="/residences/{{ p.residence_true_id }}/">
+                                    {{ p.city_of_residence }}
+                                </a>
+                            {% else %}
+                                —
+                            {% endif %}
+                        </td>
+
+                        <td>
+                            {% if p.residence_country %}
+                                <a href="/countries/{{ p.country_true_id }}/">
+                                    {{ p.residence_country }}
+                                </a>
+                            {% else %}
+                                —
+                            {% endif %}
+                        </td>
+                        
+                        <td class="col-actions">
+                            <a class="btn-small" href="/people/{{ p.id }}/">Ver</a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+{% endblock %}

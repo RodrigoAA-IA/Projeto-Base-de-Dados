@@ -1,0 +1,103 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<div class="page-container">
+
+    <div class="page-grid">
+
+        <!-- FLASHCARD À ESQUERDA -->
+        <section class="flashcard">
+
+            <h1>{{ person.full_name }}</h1>
+            <div class="section-divider"></div>
+
+            <p><strong>Rank:</strong> {{ person.rank }}</p>
+            <p><strong>Riqueza:</strong> {{ person.wealth }} M USD</p>
+            <p><strong>Idade:</strong> {{ person.age }}</p>
+
+            <p><strong>Cidadania:</strong> {{ person.citizenship }}</p>
+            <p><strong>Género:</strong> {{ person.gender }}</p>
+            <p><strong>Status:</strong> {{ person.status }}</p>
+
+            <hr style="margin: 18px 0;">
+
+            <p><strong>Indústria:</strong><br>{{ person.industry_name or "—" }}</p>
+
+            <p><strong>Residência:</strong><br>
+                {{ person.city_of_residence or "—" }},
+                {{ person.residence_country or "—" }}
+            </p>
+
+            <hr style="margin: 18px 0;">
+
+            <h3>Fontes de Riqueza</h3>
+            <ul>
+                {% if sources %}
+                    {% for s in sources %}
+                        <li>{{ s.source_name }}</li>
+                    {% endfor %}
+                {% else %}
+                    <li>Sem fontes registadas</li>
+                {% endif %}
+            </ul>
+
+            <a href="/people/" class="btn-small">← Voltar</a>
+
+        </section>
+
+
+        <!-- TABELA DETALHADA À DIREITA -->
+        <section class="table-box">
+
+            <h2>Informações Detalhadas</h2>
+
+            <table class="modern-table">
+                <tbody>
+
+                    <tr><th>ID</th><td>{{ person.id }}</td></tr>
+
+                    <tr><th>Rank</th><td>{{ person.rank }}</td></tr>
+
+                    <tr><th>Nome Completo</th><td>{{ person.full_name }}</td></tr>
+
+                    <tr><th>Riqueza</th><td>{{ person.wealth }}</td></tr>
+
+                    <tr><th>Idade</th><td>{{ person.age }}</td></tr>
+
+                    <tr><th>Cidadania</th><td>{{ person.citizenship }}</td></tr>
+
+                    <tr><th>Género</th><td>{{ person.gender }}</td></tr>
+
+                    <tr><th>Data de Nascimento</th><td>{{ person.birth_date }}</td></tr>
+
+                    <tr><th>Título</th><td>{{ person.title }}</td></tr>
+
+                    <tr><th>Organização</th><td>{{ person.organization }}</td></tr>
+
+                    <tr><th>Self-Made?</th><td>{{ person.self_made }}</td></tr>
+
+                    <tr><th>Status</th><td>{{ person.status }}</td></tr>
+
+                    <tr>
+                        <th>Residência</th>
+                        <td>
+                            {{ person.city_of_residence or "—" }},
+                            {{ person.residence_country or "—" }}
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>Indústria</th>
+                        <td>{{ person.industry_name or "—" }}</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </section>
+
+    </div>
+</div>
+
+{% endblock %}
+

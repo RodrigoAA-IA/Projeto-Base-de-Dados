@@ -1,0 +1,68 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="page-container">
+
+    <div class="page-grid">
+
+        <!-- FLASHCARD -->
+        <section class="flashcard">
+
+            <h1>{{ source.source_name }}</h1>
+            <div class="section-divider"></div>
+
+            <p>
+                Esta página mostra todos os bilionários associados a esta fonte
+                de riqueza, ordenados por riqueza.
+            </p>
+
+            <a href="/sources/" class="btn-small" style="margin-top: 10px;">
+                ← Voltar
+            </a>
+
+        </section>
+
+
+        <!-- TABELA DE PESSOAS -->
+        <section class="table-box">
+
+            <h2>Pessoas Associadas</h2>
+
+            {% if people %}
+            <div class="scroll-table">
+                <table class="modern-table">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Riqueza</th>
+                            <th class="col-actions">Perfil</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for p in people %}
+                        <tr>
+                            <td>{{ p.full_name }}</td>
+                            <td>{{ p.wealth }}</td>
+                            <td class="col-actions">
+                                <a class="btn-small" href="/people/{{ p.id }}/">Ver</a>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+
+                </table>
+            </div>
+
+            {% else %}
+                <p>Nenhuma pessoa está associada a esta fonte.</p>
+            {% endif %}
+
+        </section>
+
+    </div>
+
+</div>
+
+{% endblock %}

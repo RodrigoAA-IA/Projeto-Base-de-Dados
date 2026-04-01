@@ -1,0 +1,15 @@
+<div class="page-header-clean">
+    <h1 class="page-header-title">{{ title }}</h1>
+    
+    {% if description %}
+    <p class="page-header-desc">{{ description }}</p>
+    {% endif %}
+
+    {% if list_items %}
+    <ul class="page-header-list">
+        {% for item in list_items %}
+            <li>✓ {{ item }}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+</div>

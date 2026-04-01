@@ -1,0 +1,64 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="page-header-clean">
+    <h1 class="page-header-title">Indústrias</h1>
+
+    <p class="page-header-desc">
+        Esta secção apresenta todas as indústrias registadas no sistema.
+        Cada indústria está associada a um conjunto de bilionários
+        cuja principal área de atuação pertence a esta categoria.
+    </p>
+
+    <ul class="page-header-list">
+        <li>✔ Lista completa de indústrias</li>
+        <li>✔ Acesso às pessoas de cada indústria</li>
+        <li>✔ Organização simples e clara</li>
+    </ul>
+</div>
+
+<div class="page-container">
+
+    <h2 style="margin-top: 30px;">Lista de Indústrias</h2>
+
+    <p class="result-info">
+        Total de <strong>{{ industries|length }}</strong> indústrias registadas.
+    </p>
+    <div style="margin-bottom: 20px; text-align: right;">
+        <form action="/industry/" method="get" style="display: inline-block;">
+            <input type="text" name="q" placeholder="Pesquisar indústria..." value="{{ search_query if search_query else '' }}" style="padding: 10px; border: 1px solid #ddd; border-radius: 6px; width: 250px;">
+            <button type="submit" class="btn-small" style="border: none; cursor: pointer; padding: 11px 20px;">Pesquisar</button>
+            {% if search_query %}<a href="/industry/" style="margin-left: 10px; color: #666; text-decoration: none;">✕ Limpar</a>{% endif %}
+        </form>
+    </div>
+    <div class="table-box">
+        <div class="scroll-table">
+            <table class="modern-table">
+                <thead>
+                    <tr>
+                        <th class="col-small">ID</th>
+                        <th>Nome</th>
+                        <th class="col-actions">Detalhes</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for ind in industries %}
+                    <tr>
+                        <td class="col-small">{{ ind.id }}</td>
+                        <td>{{ ind.industry_name }}</td>
+                        <td class="col-actions">
+                            <a class="btn-small" href="/industry/{{ ind.id }}/">Ver</a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
+

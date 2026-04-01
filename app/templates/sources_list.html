@@ -1,0 +1,64 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="page-header-clean">
+    <h1 class="page-header-title">Fontes de Riqueza</h1>
+
+    <p class="page-header-desc">
+        As fontes representam a origem da riqueza associada a cada bilionário.
+        Um indivíduo pode ter várias fontes, pelo que esta tabela resume todas
+        as existentes no sistema.
+    </p>
+
+    <ul class="page-header-list">
+        <li>✔ Lista completa de todas as fontes</li>
+        <li>✔ Ligação às pessoas associadas</li>
+        <li>✔ Informação organizada automaticamente</li>
+    </ul>
+</div>
+
+<div class="page-container">
+
+    <h2 style="margin-top: 30px;">Lista de Fontes</h2>
+
+    <p class="result-info">
+        Total de <strong>{{ sources|length }}</strong> fontes registadas.
+    </p>
+    <div style="margin-bottom: 20px; text-align: right;">
+        <form action="/sources/" method="get" style="display: inline-block;">
+            <input type="text" name="q" placeholder="Pesquisar fonte (ex: Tesla)..." value="{{ search_query if search_query else '' }}" style="padding: 10px; border: 1px solid #ddd; border-radius: 6px; width: 250px;">
+            <button type="submit" class="btn-small" style="border: none; cursor: pointer; padding: 11px 20px;">Pesquisar</button>
+            {% if search_query %}<a href="/sources/" style="margin-left: 10px; color: #666; text-decoration: none;">✕ Limpar</a>{% endif %}
+        </form>
+    </div>
+    <div class="table-box">
+        <div class="scroll-table">
+            <table class="modern-table">
+                <thead>
+                    <tr>
+                        <th class="col-small">ID</th>
+                        <th>Fonte</th>
+                        <th class="col-actions">Detalhes</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for s in sources %}
+                    <tr>
+                        <td class="col-small">{{ s.id }}</td>
+                        <td>{{ s.source_name }}</td>
+                        <td class="col-actions">
+                            <a class="btn-small" href="/sources/{{ s.id }}/">Ver</a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+
+            </table>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
